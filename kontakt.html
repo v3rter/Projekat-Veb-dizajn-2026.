@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurelia Hotel - Kontakt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a href="index.html" class="logo">AURELIA</a>
+<ul class="nav-links">
+<li><a href="index.html">Početna</a></li>
+<li><a href="sobe.html">Sobe</a></li>
+<li><a href="kontakt.html" class="active">Kontakt</a></li>
+</ul>
+</nav>
+</header>
+<section class="page-banner">
+<p class="subtitle">TU SMO ZA VAS</p>
+<h1>Kontaktirajte nas</h1>
+<p>Rado ćemo odgovoriti na sva vaša pitanja.</p>
+</section>
+<section class="contact-section">
+<div class="contact-info">
+<h2>Posetite nas</h2>
+<p><strong>Adresa:</strong> Planinska 12, Srbija</p>
+<p><strong>Email:</strong> info@aureliahotel.rs</p>
+<p><strong>Telefon:</strong> +381 60 000 000</p>
+<p>Radujemo se vašem dolasku!</p>
+</div>
+<form class="contact-form">
+<label for="name">Ime i prezime</label>
+<input type="text" id="name" name="name" placeholder="Unesite ime i prezime" required>
+<label for="email">Email adresa</label>
+<input type="email" id="email" name="email" placeholder="Unesite email" required>
+<p>Šta vas zanima?</p>
+
+<label>
+    <input type="checkbox" name="interesovanje" value="sobe">
+    Sobe
+</label>
+
+<label>
+    <input type="checkbox" name="interesovanje" value="spa">
+    Wellness i spa
+</label>
+
+<label for="subject">Više informacija</label>
+<input type="text" id="subject" name="subject" placeholder="Broj soba, datum...">
+<label for="message">Vaša poruka</label>
+<textarea id="message" name="message" placeholder="Napišite poruku..." required></textarea>
+<button type="submit" class="btn">Pošaljite</button>
+
+</form>
+</section>
+<footer>
+<p>© 2026 AURELIA HOTEL</p>
+</footer>
+</body>
+</html>
